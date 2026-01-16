@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+:root {
+  --font-main: 'Inter', system-ui, sans-serif;
+  --bg-main: #f3f4f6;
+  /* gray-100 */
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-main);
+  -webkit-font-smoothing: antialiased;
+}
+
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #e2e8f0;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #cbd5e1;
+}
